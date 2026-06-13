@@ -1,0 +1,26 @@
+# ─── 运行时依赖 ───
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+sqlalchemy==2.0.25
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# ─── 认证 ───
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+python-multipart==0.0.6
+
+# ─── 数据库 ───
+pymysql==1.1.0
+alembic==1.16.5
+
+# ─── 工具 ───
+python-dotenv==1.0.0
+email-validator==2.1.0
+
+# ─── 开发/测试 ───
+pytest==8.4.2
+httpx==0.27.2
+ruff==0.15.17
+pre-commit==4.3.0

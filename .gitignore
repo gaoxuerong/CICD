@@ -1,0 +1,50 @@
+# ─── 项目文件 ───
+1.md
+2.md
+3.md
+skills-lock.json
+
+# ─── AI/Agent 配置文件 ───
+.claude/
+.agent/
+.agents/
+
+# ─── 依赖 ───
+node_modules/
+frontend/node_modules/
+
+# ─── Python ───
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# ─── 环境变量（含敏感信息） ───
+.env
+.env.local
+.env.production
+
+# ─── 运行时 ───
+*.log
+backend/backend.log
+
+# ─── IDE ───
+.idea/
+.vscode/
+
+# ─── macOS ───
+.DS_Store
+
+# ─── 数据库 ───
+*.db
+*.sqlite
+dump.rdb
+frontend/dump.rdb
+
+# ─── 前端构建缓存 ───
+frontend/src/.umi/
+frontend/dist/
